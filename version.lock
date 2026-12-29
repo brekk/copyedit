@@ -1,5 +1,5 @@
 {
-  "buildHash": "e8bc1f7afe34d8a496b3e5222ce67ff8",
+  "buildHash": "a17ec6880ccd1294d803915c2c1bdfb5",
   "jsApi": {
     "apiAliases": {
        "DistanceConfig": "{ useDamerau :: Boolean, weights :: { delete :: Byte, insert :: Byte, substitute :: Byte } }"
