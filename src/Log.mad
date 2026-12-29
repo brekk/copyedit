@@ -14,8 +14,6 @@ copyedit
 import Party from "PartyBus"
 import PartyJson from "PartyBus/Json"
 
-
-
 export tags = {
   copyedit: Party.tag("copyedit"),
   info: Party.tagWithScope("copyedit", ["info"]),

@@ -2,8 +2,6 @@ import IO from "IO"
 
 import CopyEdit from "@/CopyEdit"
 
-
-
 main = () => {
   // 1_b change
   IO.pTrace("distance!", CopyEdit.distance("madlib", "adlib"))

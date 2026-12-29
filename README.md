@@ -3,7 +3,7 @@
 levenshtein-damerau x madlib
 
 [![Madlib Project Badge](https://img.shields.io/badge/madlib-purple?logo=github&logoSize=auto)](//github.com/madlib-lang/madlib) <!-- $MADLIB.projectBadge -->
-[![copyedit v0.0.3](https://img.shields.io/badge/v0.0.3-purple?label=version)](//github.com/brekk/copyedit) <!-- $MADLIB.json.version -->
+[![copyedit v0.1.1](https://img.shields.io/badge/v0.1.1-purple?label=version)](//github.com/brekk/copyedit) <!-- $MADLIB.json.version -->
 
 ```madlib
 import CopyEdit from "copyedit"

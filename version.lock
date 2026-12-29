@@ -1,5 +1,5 @@
 {
-  "buildHash": "a17ec6880ccd1294d803915c2c1bdfb5",
+  "buildHash": "7ac76ccccc8388900efd0a18ce113fc3",
   "jsApi": {
     "apiAliases": {
        "DistanceConfig": "{ useDamerau :: Boolean, weights :: { delete :: Byte, insert :: Byte, substitute :: Byte } }"
@@ -18,6 +18,10 @@
        "nearestAllWithConfig": "{ useDamerau :: Boolean, weights :: { delete :: Byte, insert :: Byte, substitute :: Byte } } -> String -> List String -> Maybe (List String)",
        "nearestWithConfig": "{ useDamerau :: Boolean, weights :: { delete :: Byte, insert :: Byte, substitute :: Byte } } -> String -> List String -> Maybe String",
        "src/Log.mad#env": "(Show a, Show b, Show c, Show d) => { copyedit :: String -> d -> d, detail :: String -> b -> b, info :: String -> c -> c, verbose :: String -> a -> a }",
+       "src/Log.mad#jsonCopyedit": "Json a => String -> a -> a",
+       "src/Log.mad#jsonDetail": "Json a => String -> a -> a",
+       "src/Log.mad#jsonInfo": "Json a => String -> a -> a",
+       "src/Log.mad#jsonVerbose": "Json a => String -> a -> a",
        "src/Log.mad#tags": "{ copyedit :: Tag, detail :: Tag, info :: Tag, verbose :: Tag }",
        "src/Log.mad#tapped": "(Show a, Show b, Show c, Show d) => { copyedit :: String -> (e -> d) -> e -> e, detail :: String -> (f -> b) -> f -> f, info :: String -> (g -> c) -> g -> g, verbose :: String -> (h -> a) -> h -> h }"
     },
@@ -41,10 +45,14 @@
        "nearestAllWithConfig": "{ useDamerau :: Boolean, weights :: { delete :: Byte, insert :: Byte, substitute :: Byte } } -> String -> List String -> Maybe (List String)",
        "nearestWithConfig": "{ useDamerau :: Boolean, weights :: { delete :: Byte, insert :: Byte, substitute :: Byte } } -> String -> List String -> Maybe String",
        "src/Log.mad#env": "(Show a, Show b, Show c, Show d) => { copyedit :: String -> d -> d, detail :: String -> b -> b, info :: String -> c -> c, verbose :: String -> a -> a }",
+       "src/Log.mad#jsonCopyedit": "Json a => String -> a -> a",
+       "src/Log.mad#jsonDetail": "Json a => String -> a -> a",
+       "src/Log.mad#jsonInfo": "Json a => String -> a -> a",
+       "src/Log.mad#jsonVerbose": "Json a => String -> a -> a",
        "src/Log.mad#tags": "{ copyedit :: Tag, detail :: Tag, info :: Tag, verbose :: Tag }",
        "src/Log.mad#tapped": "(Show a, Show b, Show c, Show d) => { copyedit :: String -> (e -> d) -> e -> e, detail :: String -> (f -> b) -> f -> f, info :: String -> (g -> c) -> g -> g, verbose :: String -> (h -> a) -> h -> h }"
     },
     "apiTypes": {}
   },
-  "versionHash": "e5d18b4e2c1dc1975775ee385ab41c85"
+  "versionHash": "7663d0c47292d3c50eb71d008ed8a340"
 }
